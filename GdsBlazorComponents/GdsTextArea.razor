@@ -1,0 +1,10 @@
+﻿@inherits InputTextArea
+
+<textarea id="@_resolvedId"
+       name="@NameAttributeValue"
+       @attributes="AdditionalAttributes"
+       class="@CssClass"
+       rows="@Rows"
+       @bind="CurrentValueAsString"
+       @bind:event="onchange"
+       aria-describedby="@CascadedFieldContext?.DescribedBy" />
